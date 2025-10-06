@@ -1,0 +1,16 @@
+version: 2
+exposures:
+ - name: executive_dashboard
+   label: Executive Dashboard
+   type: dashboard
+   maturity: low
+   url: https://929e0a90.us2a.app.preset.io/superset/dashboard/p/E8PAdwnj9xN/
+   description: Executive Dashboard about Airbnb listings and hosts
+   
+   depends_on:
+     - ref('dim_listings_with_hosts')
+     - ref('mart_fullmoon_reviews')
+ 
+   owner:
+     name: Zoltan C. Toth
+     email: hello@learndbt.com
